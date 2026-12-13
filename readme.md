@@ -22,3 +22,9 @@ bash
 systemctl status nombre-servicio
 sudo systemctl restart nombre-servicio
 ```
+# Gestión de usuarios
+```
+bash 
+sudo adduser -m 
+sudo deluser 
+```
