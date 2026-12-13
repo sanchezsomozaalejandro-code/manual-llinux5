@@ -40,3 +40,12 @@ chown
 apt update
 apt install
 ``` 
+# Recomendaciones de seguridad
+* Mantener el sistema actualizado para corregir fallos 
+```
+bash
+sudo apt update
+sudo apt upgrade
+``` 
+* No tocar como root
+* Usar contraseñas seguras
