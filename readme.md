@@ -5,3 +5,14 @@ Este repositorio contiene documentacion basica sobre administración de sistemas
 -Permisos
 -Redes
 -Servicios
+## Comandos utiles
+Para consultar la configuración de red
+```
+bash
+ip addr
+```
+Para comprobar la conectividad
+```
+bash
+ping 8.8.8.8
+```
