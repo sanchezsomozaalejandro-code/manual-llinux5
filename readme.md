@@ -16,3 +16,9 @@ Para comprobar la conectividad
 bash
 ping 8.8.8.8
 ```
+# Gestion de servicios 
+```
+bash
+systemctl status nombre-servicio
+sudo systemctl restart nombre-servicio
+```
