@@ -31,3 +31,12 @@ sudo deluser
 ## Información del proyecto
 Esta documentación se ha realizado utilizando Markdown.
 El control de versiones se realiza mediante Git y el repositorio remoto se encuentra alojado en GitHub
+## Proximas mejoras 
+Permisos de archivos y gestión de paquetes
+``
+bahs
+chmod
+chown
+apt update
+apt install
+``
