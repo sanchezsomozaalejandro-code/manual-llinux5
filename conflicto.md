@@ -1,3 +1,2 @@
 
-# Prueba conflicto 
-Este documento explica como funciona Git
+Este documento explica como git registra y organiza las versiones de un proyecto
