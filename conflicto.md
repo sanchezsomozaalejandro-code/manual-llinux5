@@ -1,2 +1,2 @@
-# Prueba de conflictos
-Esto explica como Git registra y organiza las versiones de un proyecto
+# Prueba de conflicto
+Este documento explica como Git registra versiones y permite trabajar con distintas ramas
