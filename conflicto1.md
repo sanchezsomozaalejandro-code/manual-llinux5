@@ -1,2 +1,2 @@
 # Prueba de conflictos
-Este documento xplica como funciona Git
+Este documento explica como Git permite trabajar con distintas ramas
